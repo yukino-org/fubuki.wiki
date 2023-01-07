@@ -1,1 +1,1 @@
-Welcome to the fubuki wiki!
+Refer the side bar for contents.
